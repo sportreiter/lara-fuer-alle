@@ -13,6 +13,7 @@ Website: https://reith-privat.de/lara-fuer-alle/
 
 1. Lies [die Sicherheitsregeln](SECURITY.md) und [die Anleitung für KI-Assistenten](AGENTS.md).
 2. Wähle einen Anwendungsfall: [VPS-Anbindung](rezepte/vps-anbindung.md), [Memory](rezepte/memory.md) oder [DMS](rezepte/dms.md).
+   Für den Betrieb: [quantensicher absichern](rezepte/quantensicher.md), [Backup mit Probe-Wiederherstellung](rezepte/backup-mit-restore-test.md) und [nach einem VPS-Upgrade prüfen](rezepte/vps-upgrade-pruefen.md).
 3. Entscheide mit deinem Assistenten, welche Infrastruktur du wirklich brauchst. Ein NAS ist optional.
 4. Prüfe Änderungen zunächst lokal, mit synthetischen Daten und ohne produktive Schreibrechte. Zugangsdaten niemals in Chats, Issues oder Repositories speichern.
 5. Behalte die Kontrolle: Öffentliche Freigaben, Migrationen und das Löschen von Daten brauchen eine ausdrückliche Bestätigung.

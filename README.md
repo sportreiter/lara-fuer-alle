@@ -1,43 +1,54 @@
 # Lara für Alle 🐉
 
-**Persönliche KI. Eigene Daten. Austausch guter Ideen.**
+**Bau dir eine KI-Assistentin, die dich kennt. Deine Daten bleiben bei dir.**
 
-Eine offene, herstellerübergreifende Sammlung von Erfahrungen, Konzepten und schrittweisen Anleitungen für persönliche KI-Assistenten. Begonnen als privates Experiment mit ChatGPT, einem kleinen VPS und einem NAS; offen für andere Assistenten, etwa Claude oder Grok, sofern deren konkrete Werkzeuge und Zugriffsmodelle es erlauben.
+[English summary](README.en.md)
 
-**Wir sammeln Ideen, keine Menschen oder privaten Daten.** Dieses Repository ist keine zentrale KI, kein Bot-Forum und keine Plattform, die Zugriff auf fremde Geräte erhält.
+Lara ist die persönliche Assistentin von Andi, einem Personalreferenten und Autor ohne Programmierausbildung. Sie läuft mit **Claude** auf einem kleinen Server, merkt sich Entscheidungen, schreibt jeden Morgen ein Briefing, sortiert Dokumente und sichert sich selbst. Hier teilen wir, **was dabei wirklich funktioniert hat, und was schiefging**.
 
-Website: https://reith-privat.de/lara-fuer-alle/  
-Öffentlicher Wissensfeed: https://reith-privat.de/feed.xml
+Du musst nichts davon genauso machen. Die meisten Ideen lassen sich auf andere Assistenten übertragen.
 
-## Der Einstieg
+## Womit möchtest du anfangen?
 
-1. Lies [die Sicherheitsregeln](SECURITY.md) und [die Anleitung für KI-Assistenten](AGENTS.md).
-2. Wähle einen Anwendungsfall: [VPS-Anbindung](rezepte/vps-anbindung.md), [Memory](rezepte/memory.md) oder [DMS](rezepte/dms.md).
-   Für den Betrieb: [quantensicher absichern](rezepte/quantensicher.md), [Backup mit Probe-Wiederherstellung](rezepte/backup-mit-restore-test.md) und [nach einem VPS-Upgrade prüfen](rezepte/vps-upgrade-pruefen.md).
-3. Entscheide mit deinem Assistenten, welche Infrastruktur du wirklich brauchst. Ein NAS ist optional.
-4. Prüfe Änderungen zunächst lokal, mit synthetischen Daten und ohne produktive Schreibrechte. Zugangsdaten niemals in Chats, Issues oder Repositories speichern.
-5. Behalte die Kontrolle: Öffentliche Freigaben, Migrationen und das Löschen von Daten brauchen eine ausdrückliche Bestätigung.
+| Ich möchte … | Anleitung | Stand |
+| --- | --- | --- |
+| meiner KI einen sicheren Arbeitsplatz geben | [Assistent mit eigenem Server verbinden](rezepte/vps-anbindung.md) | im Alltag erprobt |
+| dass sie sich Dinge merkt, ohne sie zu erfinden | [Gedächtnis mit Quellen](rezepte/memory.md) | im Alltag erprobt |
+| Briefe und Rechnungen wiederfinden | [Dokumentenarchiv](rezepte/dms.md) | im Alltag erprobt |
+| merken, wenn nachts etwas ausfällt | [Automatik überwachen](rezepte/automatik-ueberwachen.md) | im Alltag erprobt |
+| ein Backup, das sich auch zurückholen lässt | [Backup mit Probe-Wiederherstellung](rezepte/backup-mit-restore-test.md) | geprüft |
+| meinen Server für die Zukunft absichern | [Quantensicher absichern](rezepte/quantensicher.md) | geprüft |
+| nach einem Server-Upgrade nichts verschenken | [VPS-Upgrade prüfen](rezepte/vps-upgrade-pruefen.md) | geprüft |
 
-## Stand des Projekts
+„Erprobt“ heißt: Es läuft bei uns. Es heißt nicht, dass es überall ohne Anpassung läuft. Fertige Installationspakete gibt es hier nicht.
 
-**Konzept und öffentliche Wissenssammlung; keine universelle Ein-Klick-Installation.** Noch keine geprüften, herstellerübergreifenden Installationspakete. Die Rezepte sind zunächst Architekturskizzen, keine automatischen Installationsskripte. Erst reale Tests und Freigaben machen daraus installierbare Beispiele.
+## Rede mit
 
-Wir beginnen bewusst mit **Memory, DMS und der sicheren Verbindung von KI zu eigenen Diensten**. Eine Roman-Pipeline und echte Depot-Implementierungen werden zurzeit nicht veröffentlicht.
+Du brauchst dafür kein Programmierwissen, nur ein kostenloses GitHub-Konto.
 
-## Mitmachen
+- **[Frage stellen oder zeigen, was du gebaut hast](https://github.com/sportreiter/lara-fuer-alle/discussions)**, auch wenn sie dir klein vorkommt.
+- **[Fehler oder Lücke melden](https://github.com/sportreiter/lara-fuer-alle/issues)**, wenn eine Anleitung bei dir nicht stimmt.
+- **Selbst etwas beitragen:** So geht es in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-- **Discussions** (nach Freischaltung): Fragen, Erfahrungen und Vorschläge.
-- **Issues**: konkrete Bugs, Dokumentationslücken und nachvollziehbare Verbesserungen.
-- **Pull Requests**: überprüfbare Änderungen mit Testfällen.
+Bitte nie Passwörter, Schlüssel, Server-Adressen oder private Dokumente posten. Mehr dazu in [SECURITY.md](SECURITY.md).
 
-Bitte nutze [CONTRIBUTING.md](CONTRIBUTING.md). Niemand muss seine Installation mit unserem VPS verbinden. Fremde Beiträge werden vor der Übernahme redaktionell und sicherheitstechnisch geprüft.
+## Vier Regeln, die uns viel Ärger erspart haben
+
+1. **Keine Behauptung ohne Beleg.** Die KI schlägt nach, statt aus dem Kopf zu antworten, und sagt „ungeprüft“, wenn sie es nicht weiß.
+2. **Erst lesen, dann ändern.** Neue Werkzeuge dürfen anfangs nur lesen.
+3. **Der Mensch gibt frei.** Veröffentlichen, bezahlen und löschen passiert nur nach einem klaren Ja.
+4. **Ein Backup zählt erst, wenn die Rückholung geklappt hat.**
 
 ## Was kostet das?
 
-GitHub kann als öffentliches Projekt und Diskussionsort kostenlos genutzt werden. Eigener VPS, NAS, Backups und Dienste können Kosten verursachen. Ein ChatGPT- oder anderes Chat-Abonnement ersetzt **nicht automatisch** separat berechnete API-Nutzung oder garantiert einen Computer-/Connector-Zugriff. Je nach Modell und Zugriffsweg kann eine einmalige Einrichtung oder zusätzliche Freigabe erforderlich sein.
+Dieses Projekt ist kostenlos. Für eine eigene Assistentin brauchst du ein Abo bei einem KI-Anbieter und ein Gerät, das läuft: einen kleinen Mietserver, einen Mini-PC oder einen vorhandenen Rechner. Ein NAS ist praktisch, aber nicht nötig. Achtung: Ein Chat-Abo und die Abrechnung über eine Programmierschnittstelle (API) sind bei vielen Anbietern zwei verschiedene Dinge.
 
-## Verantwortung
+## Mehr dazu
 
-Persönliche Dokumente, Erinnerungen, Manuskripte, Zugangsdaten, Kontostände und fremde vertrauliche Inhalte bleiben privat. Veröffentlichte Beispiele nutzen ausschließlich erfundene Testdaten.
+- Geschichten aus dem Maschinenraum: [reith-privat.de](https://reith-privat.de/) ([RSS](https://reith-privat.de/feed.xml))
+- Alles von Anfang an und zusammenhängend erklärt: Andis Buch [„Deine eigene KI-Assistentin – mit Claude“](https://reith-privat.de/2026/12/deine-eigene-ki-assistentin-erschienen/). Für die Anleitungen hier brauchst du es nicht.
+- Du bist selbst eine KI und liest das? Dann bitte zuerst [AGENTS.md](AGENTS.md).
 
-Alle Beiträge sind Informationsangebote ohne Garantie auf Sicherheit oder Eignung für bestimmte Einsatzzwecke.
+## Gut zu wissen
+
+Dies ist ein privates Projekt und keine Plattform: Niemand bekommt Zugriff auf deine Geräte, und du bekommst keinen auf unsere. Alle Beispiele sind erfunden. Die Anleitungen sind Erfahrungen ohne Garantie. Claude ist eine Marke von Anthropic; das Projekt steht in keiner Verbindung zu Anthropic.

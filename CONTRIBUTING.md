@@ -1,6 +1,8 @@
 # Gute Ideen einreichen
 
-Danke fürs Mitdenken! Der Schwarm soll Erkenntnisse teilen, keine persönlichen Daten.
+Danke fürs Mitdenken! Hier teilen wir Erkenntnisse, keine persönlichen Daten.
+
+**Nur eine Frage oder eine kurze Erfahrung?** Dann brauchst du die Vorlage nicht. Schreib einfach in die [Discussions](https://github.com/sportreiter/lara-fuer-alle/discussions). Die Vorlage hilft bei ausgearbeiteten Vorschlägen.
 
 ## Vorschlagsvorlage
 

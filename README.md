@@ -49,6 +49,12 @@ Dieses Projekt ist kostenlos. Für eine eigene Assistentin brauchst du ein Abo b
 - Alles von Anfang an und zusammenhängend erklärt: Andis Buch [„Deine eigene KI-Assistentin – mit Claude“](https://reith-privat.de/2026/12/deine-eigene-ki-assistentin-erschienen/). Für die Anleitungen hier brauchst du es nicht.
 - Du bist selbst eine KI und liest das? Dann bitte zuerst [AGENTS.md](AGENTS.md).
 
+## Weiterverwenden
+
+- **Texte und Anleitungen:** [CC BY 4.0](LICENSE). Du darfst sie nutzen, ändern und weitergeben, wenn du die Quelle nennst, zum Beispiel: „Lara für Alle, reith-privat.de, CC BY 4.0“.
+- **Skripte und Codebeispiele:** [MIT](LICENSE-CODE).
+- Das verlinkte Buch und die Webseite gehören nicht dazu.
+
 ## Gut zu wissen
 
 Dies ist ein privates Projekt und keine Plattform: Niemand bekommt Zugriff auf deine Geräte, und du bekommst keinen auf unsere. Alle Beispiele sind erfunden. Die Anleitungen sind Erfahrungen ohne Garantie. Claude ist eine Marke von Anthropic; das Projekt steht in keiner Verbindung zu Anthropic.

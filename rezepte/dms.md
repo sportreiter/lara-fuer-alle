@@ -1,13 +1,28 @@
-# Rezeptentwurf: Persönliches Dokumentenmanagement (DMS)
+# Rezept: Persönliches Dokumentenarchiv
 
-**Status: Architektur- und Testskizze, keine fertige Installationsanleitung.**
+**Stand: im Alltag erprobt mit mehreren hundert Dokumenten auf einem NAS (Dezember 2026).**
 
-Ziel: Rechnungen und andere Dokumente privat ablegen, durchsuchbar machen und Fristen zuverlässig erkennen – ohne sensible Unterlagen an fremde KI-Dienste zu übergeben.
+Ziel: Briefe und Rechnungen einmal ablegen, wiederfinden und keine Frist verpassen.
 
-**Bausteine:** gesicherter Importordner → Dateitypprüfung → lokale PDF-Textextraktion / bei Bedarf OCR → nachvollziehbare Metadaten → Archivablage mit stabiler Dokument-ID → lokale Suche → getrennte Fristen-/Zahlungsstatus.
+## Der Ablauf
 
-**Wichtige Sicherheitsregeln:** Original unverändert behalten; Dubletten erkennen; widersprüchliche Datumsfelder als unklar markieren; OCR-Ergebnis nicht als bestätigte Zahlungsfrist ausgeben; kein automatisches Bezahlen oder Versicherungs-Einreichen; Protokolle und Backups prüfen.
+1. **Eingang:** Ein Ordner nimmt Scans und PDFs auf.
+2. **Text lesen:** Enthält das PDF schon Text, wird er übernommen. Sonst liest ihn eine Texterkennung (OCR) auf dem eigenen Gerät.
+3. **Verzeichnis:** Datum, Absender, Art und Text kommen in eine kleine Datenbank. Jede Datei hat eine feste Kennung, damit Doppeltes auffällt.
+4. **Ablage:** Das Original bleibt unverändert und liegt in einem gewöhnlichen Ordner, etwa nach Jahren. So findest du alles auch ohne KI.
+5. **Rechnungen:** Betrag und Frist werden **vorgeschlagen**. Erst dein Ja macht daraus eine Aufgabe.
 
-**Synthetischer Test:** Beispielrechnung A nennt zwei unterschiedliche Zahlungsfristen. Erwartung: Manuelle Prüfung statt stiller Auswahl eines Datums. Testdokumente enthalten keine echten Namen oder Rechnungsnummern.
+## Wichtige Regeln
 
-**Voraussetzungen:** privater Speicher, Backup, je nach Dokumentenart lokale OCR-Software. Ein NAS ist optional.
+- Nichts bezahlt sich von selbst.
+- Widersprüchliche Angaben werden als „unklar“ gemeldet, nicht still entschieden.
+- Der Inhalt deiner Briefe gehört nicht ins allgemeine Gedächtnis des Assistenten.
+- Die Texterkennung läuft lokal. **Aber:** Stellst du einer Cloud-KI eine Frage zu einem Dokument, liest sie den nötigen Text mit. Prüfe vorher, ob das für dich in Ordnung ist.
+
+## Kleiner Test mit erfundenen Daten
+
+Lege eine Beispielrechnung an, die zwei verschiedene Zahlungsfristen nennt. Erwartet: Der Assistent fragt nach, statt sich eine auszusuchen.
+
+## Grenzen
+
+Texterkennung verliest sich, besonders bei Fotos, Tabellen und Handschrift. Beträge und Kontodaten vor dem Bezahlen immer mit dem Original vergleichen. Ein NAS ist praktisch, eine Festplatte mit Backup reicht auch.

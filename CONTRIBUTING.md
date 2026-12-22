@@ -16,4 +16,6 @@ Danke fürs Mitdenken! Hier teilen wir Erkenntnisse, keine persönlichen Daten.
 
 Nur geprüfte Ideen können später als kuratierter Artikel auf reith-privat.de erscheinen. Eine GitHub-Diskussion ist **keine automatische Veröffentlichungsfreigabe**.
 
+Mit deinem Beitrag erklärst du dich einverstanden, dass Texte unter [CC BY 4.0](LICENSE) und Code unter [MIT](LICENSE-CODE) stehen.
+
 Für konkrete Codebeiträge: kleine nachvollziehbare Änderungen mit Tests und sicherem Rückweg. Keine Produktions-Configs, Zugangsdaten oder Live-Kopien.

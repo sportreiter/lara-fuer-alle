@@ -16,4 +16,6 @@ The guides are in German. Your browser or your own assistant can translate them,
 | prepare my server for post-quantum cryptography | [Post-quantum checks](rezepte/quantensicher.md) |
 | get everything I pay for after a server upgrade | [Check a VPS upgrade](rezepte/vps-upgrade-pruefen.md) |
 
+Texts are licensed under [CC BY 4.0](LICENSE) (credit: “Lara für Alle, reith-privat.de”), scripts and code samples under [MIT](LICENSE-CODE).
+
 Please never post passwords, keys, server addresses or private documents. This is a private project that shares experience without any warranty. Claude is a trademark of Anthropic; this project is not affiliated with Anthropic.
